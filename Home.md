@@ -4,6 +4,10 @@ The Temporal Fusion Transform model is a transformer based model. It is large an
 
 ![image](https://github.com/user-attachments/assets/932ea164-4a0f-4acc-812f-1e8f471ac2e4)
 
+[TFT Architecture](https://github.com/user-attachments/files/17285353/transformer_model_1.pdf)
+
+
+
 The Temporal Convolution Network model uses an adaptation of CNN architecture to process temporal data.  The TCN architecture did not achieve as high of degree of accuracy as the TFT model, but is much faster to train and run.  Below shows a similar graph as above but for the TCN model.
 
 ![image](https://github.com/user-attachments/assets/6887c7e9-b51c-4e70-b25f-4431cfec79f2)
